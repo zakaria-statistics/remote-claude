@@ -1,0 +1,162 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} and #2 \\
+      \textit{\small#3} and \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 and #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\huge \scshape Zakaria EL MOUMNAOUI} \\ \vspace{2pt}
+    Casablanca, Morocco \\
+    \small
+    +212 622906171 $|$ 
+    \href{mailto:zakariaelmoumnaoui96@gmail.com}{zakariaelmoumnaoui96@gmail.com} $|$ 
+    \href{https://www.linkedin.com/in/zakariaelmoumnaoui/}{LinkedIn} $|$
+    \href{https://github.com/zakaria-statistics}{GitHub}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\small{
+\textbf{AI Infrastructure and MLOps Engineer} specializing in architecting scalable platforms for Generative AI on Azure and AWS. Expert in orchestrating **GPU workloads**, deploying **LLMs** (Ollama, Mistral), and building AI Agents using Kubernetes. Proven track record of integrating AI capabilities into DevOps workflows and automating infrastructure with Terraform.
+}
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AI and MLOps}{: Ollama, LangChain, LLM Inference, AI Agents, RAG, Prompt Engineering, Open WebUI.} \\
+     \textbf{GPU Infrastructure}{: Azure NC-Series, AWS G-Series, NVIDIA Container Toolkit, CUDA drivers, GPU Quotas.} \\
+     \textbf{Containerization}{: Kubernetes (AKS, EKS, NVIDIA K8s Plugin), Helm, Docker, ArgoCD (GitOps).} \\
+     \textbf{IaC and Cloud}{: Terraform (Modules, State Locking), AWS, Azure, Ansible, Cloud-init.} \\
+     \textbf{Development}{: Python (FastAPI, LLM Automation), Bash, TypeScript, Java.} \\
+     \textbf{Security and Ops}{: HashiCorp Vault, Azure Policy, SSL/TLS, Prometheus, Grafana, GitGuardian.}
+    }}
+\end{itemize}
+
+%-----------PROJECTS (MOVED UP)-----------
+\section{AI Infrastructure Projects}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Multi-Cloud GenAI Infrastructure (Azure and AWS)} $|$ \emph{Terraform, NVIDIA GPU, Ollama}}{2024 -- 2025}
+      \resumeItemListStart
+        \resumeItem{\textbf{GPU Provisioning:} Automated the deployment of GPU-optimized VMs (\textbf{Azure NC4as\_T4}, \textbf{AWS g4dn}) using Terraform, including automatic injection of NVIDIA drivers and container toolkits via Cloud-init.}
+        \resumeItem{\textbf{Hybrid LLM Architecture:} Implemented a cost-effective inference stack using local Ollama models with API fallbacks to OpenAI. Deployed Open WebUI behind Nginx with auto-renewing SSL.}
+        \resumeItem{\textbf{Cost Optimization:} Engineered "Spot Instance" strategies and managed strict Service Quotas to minimize the operational cost of high-performance AI compute.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Kubernetes AI Agent Platform} $|$ \emph{K8s, LangChain, FastAPI}}{2025}
+      \resumeItemListStart
+        \resumeItem{\textbf{MLOps Orchestration:} Orchestrated a local AI agent platform (FastAPI + LangChain) on Kubernetes, utilizing the \textbf{NVIDIA Device Plugin} to expose GPU resources to pods.}
+        \resumeItem{\textbf{Inference Management:} Implemented SSE streaming for real-time LLM interaction and optimized container resources for stable local inference of Mistral models.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Senior Cloud DevOps Engineer}{Jan 2024 -- Present}
+      {We Are Beebay (Client: Marjane Holding)}{Casablanca, Morocco}
+      \resumeItemListStart
+        \resumeItem{\textbf{AI-Driven Automation:} Developed a Python automation module that leverages \textbf{LLMs (via API)} to analyze security reports (SonarQube, Gitleaks) and generate intelligent, context-aware executive summaries.}
+        \resumeItem{\textbf{Secure Cloud Architecture:} Designed modular Terraform environments for Azure/AWS, integrating HashiCorp Vault for dynamic secrets and ensuring strict network isolation.}
+        \resumeItem{\textbf{Advanced CI/CD:} Built robust GitLab CI pipelines with automated quality gates and containerized build agents.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Cloud DevOps Engineer}{2022 -- 2024}
+      {MTS System}{Marrakech, Morocco}
+      \resumeItemListStart
+        \resumeItem{\textbf{CI/CD Pipelines:} Industrialized deployment pipelines for Spring Boot and Next.js applications using Jenkins and ArgoCD.}
+        \resumeItem{\textbf{Kubernetes Operations:} Managed Kubernetes clusters and developed Helm charts for microservices deployment.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Master's Degree in Big Data and Cloud Computing}{2022 -- 2024}
+    {ENSET Mohammadia}{Mohammedia, Morocco}
+  \resumeSubheading
+    {Bachelor's Degree in Mathematics and Statistics}{2014 -- 2020}
+    {Faculty of Sciences Semlalia}{Marrakech, Morocco}
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Cloud and Data}{: AWS Fundamentals, (IBM) SQL and Data.} \\
+     \textbf{Containerization}{: (IBM) Docker Essentials, (IBM) Kubernetes and OpenShift.}
+    }}
+\end{itemize}
+
+\end{document}

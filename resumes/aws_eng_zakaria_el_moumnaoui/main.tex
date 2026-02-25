@@ -1,0 +1,185 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\huge \scshape Zakaria EL MOUMNAOUI} \\ \vspace{2pt}
+    Casablanca, Morocco \\
+    \small
+    +212 622906171 $|$ 
+    \href{mailto:zakariaelmoumnaoui96@gmail.com}{zakariaelmoumnaoui96@gmail.com} $|$ 
+    \href{https://www.linkedin.com/in/zakariaelmoumnaoui/}{LinkedIn} $|$
+    \href{https://github.com/zakaria-statistics}{GitHub}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+  \small{
+  DevOps and Cloud Engineer specializing in the design and operation of secure, resilient architectures on AWS and Azure. 
+  Experienced in Infrastructure as Code (Terraform), Serverless computing (Lambda), and Kubernetes orchestration. 
+  Proven track record of implementing reliable CI/CD pipelines, automating compliance, and optimizing cloud costs for enterprise clients.
+  }
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Cloud and Infrastructure}{: AWS (EC2, S3, Lambda, RDS, VPC, IAM), Azure, VMware ESXi, Proxmox.} \\
+     \textbf{Containerization}{: Kubernetes (EKS, AKS, On-prem), Helm, Operators, gitOps (ArgoCD), Docker.} \\
+     \textbf{IaC and Automation}{: Terraform (Modules, Workspaces), Ansible, Cloud-init, Packer, Vagrant.} \\
+     \textbf{CI/CD}{: GitLab CI, GitHub Actions, Jenkins, Azure DevOps.} \\
+     \textbf{Security}{: AWS IAM, Security Groups, KMS (HashiCorp Vault), SSL/TLS, VPNs, Nginx, GitGuardian.} \\
+     \textbf{Scripting and Dev}{: Bash, Python (Automation), PowerShell, Java (Spring Boot), TypeScript (Angular).} \\
+     \textbf{AIOps}{: Vector databases, Ollama, LangChain, GPU Infrastructure (AWS G-series), RAG, Agents.}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Senior Cloud DevOps Engineer}{Jan 2024 -- Present}
+      {We Are Beebay (Client: Marjane Holding)}{Casablanca, Morocco}
+      \resumeItemListStart
+        \resumeItem{\textbf{AWS Infrastructure as Code:} Architected modular Terraform environments for high-availability workloads, deploying VPCs, EC2 Bastions, and RDS PostgreSQL with automated cross-region S3 replication.}
+        \resumeItem{\textbf{Serverless Automation:} Developed Node.js Lambda functions for automated operations (RDS seeding, backups, S3 replication), orchestrated via EventBridge and S3 triggers to ensure event-driven consistency.}
+        \resumeItem{\textbf{Security \& IAM Governance:} Enforced least-privilege access using dedicated IAM Roles for EC2/Lambda and restricted Security Groups. Implemented Nginx reverse proxies with auto-renewing Let's Encrypt SSL/TLS.}
+        \resumeItem{\textbf{Automated Security Reporting:} Developed a custom Python engine to aggregate security reports (SonarQube, Gitleaks, Dependency-Check) into actionable executive summaries, integrating LLM analysis for remediation insights.}
+        \resumeItem{\textbf{Quality Governance:} Integrated static analysis tools into Gitlab CI pipelines, blocking non-compliant builds and enforcing code quality standards across the organization.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Cloud DevOps Engineer}{2022 -- 2024}
+      {MTS System}{Marrakech, Morocco}
+      \resumeItemListStart
+        \resumeItem{\textbf{Secure CI/CD Pipelines:} Designed end-to-end pipelines with Jenkins for Spring Boot and Next.js, incorporating SonarQube Quality Gates to block non-compliant builds.}
+        \resumeItem{\textbf{Infrastructure Automation:} Standardized test environments using Vagrant and Ansible, ensuring idempotency and reducing configuration drift.}
+        \resumeItem{\textbf{Traffic Management:} Configured NGINX Reverse Proxies with auto-renewing Let's Encrypt SSL/TLS certificates to secure endpoints.}
+        \resumeItem{\textbf{Kubernetes Deployment:} Managed deployments via ArgoCD, utilizing Helm charts for version control and rollback capabilities.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Specialized Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{LLM Infrastructure on AWS} $|$ \emph{Terraform, AWS G-Series, Ollama}}{2024 -- 2025}
+          \resumeItemListStart
+            \resumeItem{\textbf{GPU Workload Architecture:} Designed high-performance GPU environments using AWS g4dn/g5 instances, automated via Terraform with dynamic Spot Instance logic to optimize compute costs.}
+            \resumeItem{\textbf{Secure Deployment:} Implemented private networking with strict Security Groups, IAM User/Role segregation, and Nginx for secure HTTPS termination.}
+            \resumeItem{\textbf{Governance:} Managed AWS Service Quotas for GPU families and enforced automated destruction procedures to control cloud spend.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Kubernetes LLM Agent Platform} $|$ \emph{K8s, LangChain, NVIDIA Plugin}}{2025}
+          \resumeItemListStart
+            \resumeItem{Orchestrated a local AI agent platform using Kubernetes with NVIDIA device plugin support for GPU inference.}
+            \resumeItem{Implemented an automated GitHub Action workflow for building, testing, and deploying the FastAPI backend and JavaScript frontend.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Master's Degree in Big Data and Cloud Computing}{2022 -- 2024}
+      {ENSET Mohammadia}{Mohammedia, Morocco}
+    \resumeSubheading
+      {Bachelor's Degree in Mathematics and Statistics}{2014 -- 2020}
+      {Faculty of Sciences Semlalia}{Marrakech, Morocco}
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Containerization}{: (IBM) Docker Essentials, (IBM) Kubernetes.} \\
+     \textbf{Databases}{: (IBM) SQL and Data.} \\
+     \textbf{Networking and Systems}{: Cisco Networking Basics, NDG Linux Unhatched.}
+    }}
+ \end{itemize}
+
+%-----------Languages-----------
+\section{Languages}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{English and French}{: Fluent.}
+    }}
+ \end{itemize}
+
+\end{document}
